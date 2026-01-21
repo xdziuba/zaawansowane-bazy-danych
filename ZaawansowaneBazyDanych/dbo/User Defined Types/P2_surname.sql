@@ -1,0 +1,3 @@
+﻿CREATE TYPE [dbo].[P2_surname]
+    FROM NVARCHAR (50) NOT NULL;
+
