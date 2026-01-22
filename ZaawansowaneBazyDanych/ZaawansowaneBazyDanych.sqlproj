@@ -129,5 +129,7 @@
     <Build Include="Database Triggers\trg_Database_AuditLog.sql" />
     <Build Include="dbo\User Defined Types\P2_surname.sql" />
     <Build Include="dbo\User Defined Types\CustomerOrderHistoryType.sql" />
+    <Build Include="233812\Tables\ShopSalesCount.sql" />
+    <Build Include="233812\Tables\CustomerOrdersByYear.sql" />
   </ItemGroup>
 </Project>
